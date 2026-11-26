@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "gorillavive",
+  "version": "${version}",
+  "name": "GorillaVive",
+  "description": "Vivecraft addon: replaces walking with Gorilla Tag locomotion (push on blocks with your hands to move).",
+  "license": "MIT",
+  "icon": "assets/gorillavive/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "fr.gorillavive.GorillaVive"
+    ],
+    "modmenu": [
+      "fr.gorillavive.ModMenuIntegration"
+    ],
+    "main": [
+      "fr.gorillavive.GorillaNetwork"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "gorillavive.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "vivecraft": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "yet_another_config_lib_v3": "*"
+  }
+}
